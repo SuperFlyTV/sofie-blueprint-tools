@@ -105,6 +105,7 @@ If you need to provide translations for various text from your blueprints into m
 By default, extraction follows the TypeScript import graph from each `BlueprintEntrypoints` file, so each blueprint bundle only gets keys from source files it can statically reach. Optional `blueprint-map.mjs` exports:
 
 - **`BlueprintTranslationLocales`** — override the default locale list (`en`, `nb`, `nn`, `sv`)
+- **`BlueprintTranslationFunctions`** — override which translation functions keys are extracted from (defaults to `t` and `generateTranslation`)
 - **`BlueprintTranslationSources`** — per-entrypoint glob overrides (when manual paths are needed)
 - **`BlueprintTranslationTsconfig`** — tsconfig path for import resolution (defaults to `tsconfig.build.json` or `tsconfig.json`)
 
