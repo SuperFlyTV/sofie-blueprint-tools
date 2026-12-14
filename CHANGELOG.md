@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.6.0](https://github.com/SuperFlyTV/sofie-blueprint-tools/compare/v1.5.0...v1.6.0) (2026-12-09)
+
+
+### Features
+
+* allow consumer to configure cusom translation lexer function names ([8216671](https://github.com/SuperFlyTV/sofie-blueprint-tools/commit/821667108f832c408e3dd3aabdd7c9888964c4a3))
+
+
+### Bug Fixes
+
+* add sofie-blueprints translateable functions ([73817c5](https://github.com/SuperFlyTV/sofie-blueprint-tools/commit/73817c5557f20bccfefea518878a8f3f5af466e0))
+* add support for translating ui:category ([0250993](https://github.com/SuperFlyTV/sofie-blueprint-tools/commit/025099349578bd59743421471820dd67acdb24c4))
+* BlueprintTranslationFunctions adds instead of overrides ([09cc123](https://github.com/SuperFlyTV/sofie-blueprint-tools/commit/09cc123969e67d6e37687edd8f4a70e13ad6d412))
+
 ## [1.5.0](https://github.com/SuperFlyTV/sofie-blueprint-tools/compare/v1.4.0...v1.5.0) (2026-08-13)
 
 
